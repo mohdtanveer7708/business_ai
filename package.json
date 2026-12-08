@@ -1,0 +1,16 @@
+{
+  "name": "mandi-king-hotel-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Single-command launcher for MANDI KING HOTEL backend and frontend",
+  "scripts": {
+    "dev": "concurrently --kill-others --names \"BACKEND,FRONTEND\" --prefix-colors \"yellow,cyan\" \"npm --prefix mandi-king-hotel/backend start\" \"npm --prefix mandi-king-hotel/frontend run dev -- --open\"",
+    "start": "concurrently --kill-others --names \"BACKEND,FRONTEND\" --prefix-colors \"yellow,cyan\" \"npm --prefix mandi-king-hotel/backend start\" \"npm --prefix mandi-king-hotel/frontend run dev -- --open\"",
+    "dev:no-open": "concurrently --kill-others --names \"BACKEND,FRONTEND\" --prefix-colors \"yellow,cyan\" \"npm --prefix mandi-king-hotel/backend start\" \"npm --prefix mandi-king-hotel/frontend run dev\"",
+    "build": "npm --prefix mandi-king-hotel/frontend run build",
+    "install:all": "npm install && npm --prefix mandi-king-hotel/backend install && npm --prefix mandi-king-hotel/frontend install"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
